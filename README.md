@@ -16,10 +16,18 @@ Attack detected when:
 - Malware Flag = 1
 
 ## Visualizations
-- Security Dashboard
-- Confusion Matrix
-- Feature Importance
-- ROC Curve
+
+### Security Dashboard
+![Dashboard](siem_dashboard.png)
+
+### Confusion Matrix
+![Confusion Matrix](siem_confusion_matrix.png)
+
+### Feature Importance
+![Feature Importance](siem_feature_importance.png)
+
+### ROC Curve
+![ROC Curve](siem_roc_curve.png)
 
 ## Tech Stack
 Python, Scikit-learn, Random Forest, Pandas, Matplotlib
